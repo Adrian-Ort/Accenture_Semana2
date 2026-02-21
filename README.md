@@ -5,7 +5,7 @@ Academia Accenture
 
 ---
 
-Estos son los ejercicios de la semana 2 del programa. En general la semana estuvo enfocada en temas un poco mas avanzados de Java: excepciones personalizadas, clases anidadas, enums con logica, interfaces funcionales y patrones de diseno. Cada ejercicio tiene su propio archivo y trabaja un concepto distinto, aunque algunos los combinan.
+Estos son los ejercicios de la semana 2 del programa. En general la semana estuvo enfocada en temas un poco mas avanzados de Java: excepciones personalizadas, clases anidadas, enums con logica, interfaces funcionales y patrones de diseno. Cada ejercicio tiene su propio archivo y trabaja un concepto distinto, aunque algunos los combinan. Al final de la semana se realizo un proyecto practico de backend con Spring Batch.
 
 ---
 
@@ -35,6 +35,14 @@ El ejercicio mas completo de la semana. Se implemento un `EventBus` que funciona
 
 ---
 
+## Proyecto Practico
+
+### Procesamiento Batch con Spring Batch
+
+Se construyo una aplicacion que lee un archivo CSV con 10 empleados, transforma cada registro (nombre en mayusculas y calculo de bono del 10%) y escribe los resultados en una tabla MySQL. El proceso se ejecuta automaticamente al arrancar la aplicacion usando Spring Batch con procesamiento por chunks. El proyecto esta en la carpeta `spring-batch`.
+
+---
+
 ## Temas cubiertos en la semana
 
 - Excepciones checked, unchecked y try-with-resources
@@ -49,3 +57,5 @@ El ejercicio mas completo de la semana. Se implemento un `EventBus` que funciona
 - Patron Observer
 - Patron Strategy
 - Inyeccion de dependencias por constructor
+- Procesamiento por lotes con Spring Batch
+- Conexion a MySQL con Docker
